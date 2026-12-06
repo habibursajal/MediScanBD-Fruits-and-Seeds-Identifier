@@ -55,12 +55,8 @@ html,body,[data-testid="stAppViewContainer"]{background:var(--bg)!important}
 /* Hide the Material icon ligature that renders as the word "upload" when its icon font is overridden */
 [data-testid="stFileUploader"] button [data-testid="stIconMaterial"],
 [data-testid="stFileUploader"] button span[class*="material"]{display:none!important}
-/* Centre the remaining "Upload" label inside the button */
-[data-testid="stFileUploader"] button,
-[data-testid="stFileUploader"] button > *{
-  display:inline-flex!important;align-items:center!important;
-  justify-content:center!important;gap:0!important;text-align:center!important}
-[data-testid="stFileUploader"] button *{margin:0!important}
+/* Also hide the icon's wrapper (it keeps a fixed 16px width) so "Upload" stays centred */
+[data-testid="stFileUploader"] button span:has(> [data-testid="stIconMaterial"]){display:none!important}
 
 [data-testid="stImage"] img{
   border-radius:10px!important;width:100%!important;
