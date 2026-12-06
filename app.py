@@ -52,6 +52,9 @@ html,body,[data-testid="stAppViewContainer"]{background:var(--bg)!important}
   background:rgba(245,158,11,.15)!important;color:var(--amber)!important;
   border:1px solid rgba(245,158,11,.35)!important;border-radius:7px!important;
   font-weight:600!important;font-size:11px!important;padding:4px 12px!important}
+/* Hide the Material icon ligature that renders as the word "upload" when its icon font is overridden */
+[data-testid="stFileUploader"] button [data-testid="stIconMaterial"],
+[data-testid="stFileUploader"] button span[class*="material"]{display:none!important}
 
 [data-testid="stImage"] img{
   border-radius:10px!important;width:100%!important;
